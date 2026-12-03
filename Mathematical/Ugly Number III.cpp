@@ -5,9 +5,6 @@
     Leetcode Link               : https://leetcode.com/problems/ugly-number-iii/description/
 */
 
-
-
-
 /*********************************************************** C++ **************************************************/
 //Approach (Maths + Bianry Search)
 //T.C = O(log(min(a,b,c)))  +  O(log(r - l)) , l = 1, r = 2e9
